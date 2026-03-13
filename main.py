@@ -83,3 +83,6 @@ print("Après retrait :")
 
 emp1.afficherInformations()
 v1.afficherInformations()
+
+emp1.affecterVoiture(v2)
+
