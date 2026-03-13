@@ -61,3 +61,12 @@ emp2 = Employe("E02", "zizou", "lite")
 v1 = Voiture("AA123", 2020, "Toyota", 50000)
 v2 = Voiture("BB456", 2019, "Honda", 65000)
 v3 = Voiture("CC789", 2021, "BMW", 30000)
+
+emp1.afficherInformations()
+emp2.afficherInformations()
+
+v1.afficherInformations()
+v2.afficherInformations()
+v3.afficherInformations()
+
+
