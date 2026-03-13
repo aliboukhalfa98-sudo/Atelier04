@@ -69,4 +69,10 @@ v1.afficherInformations()
 v2.afficherInformations()
 v3.afficherInformations()
 
+emp1.affecterVoiture(v1)
+emp2.affecterVoiture(v2)
 
+print("Après assignation :")
+
+emp1.afficherInformations()
+emp2.afficherInformations()
