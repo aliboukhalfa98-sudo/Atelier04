@@ -76,3 +76,10 @@ print("Après assignation :")
 
 emp1.afficherInformations()
 emp2.afficherInformations()
+
+emp1.retirerVoiture()
+
+print("Après retrait :")
+
+emp1.afficherInformations()
+v1.afficherInformations()
