@@ -5,3 +5,36 @@ class Employe:
         self.nom = nom
         self.prenom = prenom
         self.voitureService = None
+
+    def afficherInformations(self):
+        print("Employé :", self.numeroPers, self.nom, self.prenom)
+
+        if self.voitureService:
+            print("Voiture de service :")
+            self.voitureService.afficherInformations()
+        else:
+            print("Aucune voiture assignée")
+
+    def affecterVoiture(self, voiture):
+
+        if self.voitureService is not None:
+            print("Cet employé possède déjà une voiture.")
+            return
+
+        if voiture.chauffeur is not None:
+            print("Cette voiture est déjà assignée à un autre employé.")
+            return
+
+        self.voitureService = voiture
+        voiture.chauffeur = self
+
+    def retirerVoiture(self):
+
+        if self.voitureService is None:
+            print("Cet employé n'a pas de voiture.")
+            return
+
+        self.voitureService.chauffeur = None
+        self.voitureService = None
+
+
